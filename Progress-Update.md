@@ -12,6 +12,7 @@ Here is the progress log regarding updates
 
 ### Week of Sep 18th
 
+* [JD #1](https://github.com/FasterXML/jackson3-dev/issues/11): Remove `MapperFeature.USE_STD_BEAN_NAMING`
 * Java 8 module progress:
     * Complete datatypes (`Optional`, `Stream`) integration into `jackson-databind`
     * Initial progress wrt `parameter-names`, finding issues (which probably existed but not tested due to separation)
