@@ -19,4 +19,8 @@ Here is the progress log regarding updates
     * Initial progress wrt `parameter-names`, finding issues (which probably existed but not tested due to separation)
     * Significant refactoring of `@JsonCreator` (related to parameter-names integration work) to avoid accidental override of explicit mode annotation
 
+### Week of Sep 25th
 
+* Merge 2 out of 3 Java modules:
+    * [DB#1774](https://github.com/FasterXML/jackson-databind/issues/1774): Merge `jackson-datatype-jdk8`
+    * [DB#1775](https://github.com/FasterXML/jackson-databind/issues/1775): Merge `jackson-module-parameter-names`
