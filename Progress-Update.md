@@ -24,3 +24,4 @@ Here is the progress log regarding updates
 * Merge 2 out of 3 Java modules:
     * [DB#1774](https://github.com/FasterXML/jackson-databind/issues/1774): Merge `jackson-datatype-jdk8`
     * [DB#1775](https://github.com/FasterXML/jackson-databind/issues/1775): Merge `jackson-module-parameter-names`
+* [JD #5](https://github.com/FasterXML/jackson3-dev/issues/5): Rename `JsonFactory` as `TokenStreamFactory` (?); split JSON-specific into `JsonFactory`
