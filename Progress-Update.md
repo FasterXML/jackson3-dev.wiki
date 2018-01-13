@@ -1,6 +1,16 @@
 Here is the progress log regarding updates
 
+# 2018
+
+### Week of Jan 7th
+
+* [JD #23](https://github.com/FasterXML/jackson3-dev/issues/23) (and 24): Merge `Resolvable-` and `Contextual-` interfaces into `JsonSerializer`, `JsonDeserializer`
+
 # 2017
+
+## December 2017
+
+* Converted `TokenStreamFactory` implementations to fully immutable, use Builder-style construction, configuration.
 
 ## September 2017
 
