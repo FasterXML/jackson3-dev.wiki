@@ -2,6 +2,10 @@ Here is the progress log regarding updates
 
 # 2018
 
+### Week of May 21
+
+* Decided to go with one more 2.x, 2.10, as interim.
+
 ### Week of Jan 7th
 
 * [JD #23](https://github.com/FasterXML/jackson3-dev/issues/23) (and 24): Merge `Resolvable-` and `Contextual-` interfaces into `JsonSerializer`, `JsonDeserializer`
