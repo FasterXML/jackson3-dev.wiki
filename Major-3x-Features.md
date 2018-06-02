@@ -1,4 +1,4 @@
-Here is a loose list of planned and implemented Major Features and Feature Areas for Jackson 3.x
+Here is a loose list of planned and implemented Major Features, Rewrites and Feature Areas for Jackson 3.x
 
 # Implemented Major Features
 
@@ -25,7 +25,6 @@ Code example:
 ```java
 // TO BE WRITTEN
 ```
-
 # Planned Major Features
 
 * Type categories for configuration overrides ("Scalars", "Collections", "POJOs", "Date/Time")
@@ -54,3 +53,10 @@ This new value should be used in context of "config overrides", added in Jackson
 Jackson 2.x allows specifying `required` status for properties, but only allows enforcing them for properties deserialized using Creators. It should be possible to extend this to other properties.
 
 Related to this, it should be also possible to allow defaulting, probably by extending/generalizing facilities used as specifying default value as null replacement in 2.9.
+
+# Completed Major Rewrites
+
+# Planned Major Rewrites
+
+* Properties discovery: start with full Creator discovery, THEN other properties based on that
+* Rewrite "unwrapped" handling: needed to support discovery of unknown properties (amongst other things)
