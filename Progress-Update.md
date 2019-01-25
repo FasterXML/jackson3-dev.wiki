@@ -1,3 +1,7 @@
+NOTE! Fallen behind, not updated (as you can see from dates)
+
+-----
+
 Here is the progress log regarding updates
 
 # 2018
