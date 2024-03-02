@@ -1,3 +1,7 @@
+**NOTE**: (as of March 2024) -- fallen behind; not updated since 2018
+
+------
+
 Here is a loose list of planned and implemented Major Features, Rewrites and Feature Areas for Jackson 3.x
 
 # Implemented Major Features
