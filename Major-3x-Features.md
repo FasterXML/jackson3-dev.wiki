@@ -60,7 +60,8 @@ Related to this, it should be also possible to allow defaulting, probably by ext
 
 # Completed Major Rewrites
 
+* Properties discovery: start with full Creator discovery, THEN other properties based on that (2.18)
+
 # Planned Major Rewrites
 
-* Properties discovery: start with full Creator discovery, THEN other properties based on that
 * Rewrite "unwrapped" handling: needed to support discovery of unknown properties (amongst other things)
